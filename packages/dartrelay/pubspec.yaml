@@ -1,6 +1,7 @@
 name: dartrelay
 description: Signed Dart patch delivery for Flutter apps.
 version: 0.0.1
+repository: https://github.com/smaker/dartrelay
 
 environment:
   sdk: ^3.11.5
