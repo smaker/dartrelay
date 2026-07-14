@@ -1,0 +1,11 @@
+{
+  "name": "dartrelay",
+  "private": true,
+  "packageManager": "pnpm@11.12.0",
+  "scripts": {
+    "dev": "pnpm --filter @dartrelay/web dev",
+    "build": "pnpm --filter @dartrelay/web build",
+    "lint": "pnpm --filter @dartrelay/web lint",
+    "typecheck": "pnpm --filter @dartrelay/web typecheck"
+  }
+}

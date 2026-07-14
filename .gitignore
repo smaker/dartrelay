@@ -6,3 +6,12 @@
 build/
 coverage/
 pubspec.lock
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+*.log
+.env*
+!.env.example
